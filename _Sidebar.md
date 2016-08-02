@@ -2,3 +2,4 @@
 * [Installation](installation)
 * [Examples](examples)
   * [Static text (no animation)](Static-text-(no-animation))
+  * [Color-changing-text-(animation)](Color-changing-text-(animation))
