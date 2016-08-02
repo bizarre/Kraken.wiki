@@ -1,4 +1,3 @@
-###Static text (no animation)
 In this example, text is simply placed in the top left corner of the tab list (0, 0).
 ``` java
 @EventHandler
