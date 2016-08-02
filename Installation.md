@@ -1,5 +1,3 @@
-###Installation
-
 ####Option 1: Maven repository 
     *Coming soon*
 ####Option 2: JAR
