@@ -1,4 +1,4 @@
 * [Home]( )
 * [Installation](installation)
 * [Examples](examples)
-  * [Static text (no animation)](static_text)
+  * [Static text (no animation)](Static-text-(no-animation))
